@@ -1,0 +1,113 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "SB237",
+  "title": "AN ACT relating to occupational license fees.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Accountants",
+    "Business Entities And Organizations",
+    "Charter County Government",
+    "Cities",
+    "Consolidated Local Governments",
+    "Contracts",
+    "Counties",
+    "Counties, Urban",
+    "Economic Development",
+    "Fees",
+    "Licensing",
+    "Local Government",
+    "Occupations And Professions",
+    "Short Titles And Popular Names",
+    "State Employees",
+    "Taxation",
+    "Unified Local Governments",
+    "Wages And Hours",
+    "Workforce"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Create a new section of KRS Chapter 91A to define terms; require 100% of the wages of an employee associated with the corporate office to be apportioned to the local government where the corporate office is located; exclude wages for work performed at a satellite office; require 100% of the wages of an employee assigned to a state government office to be apportioned to the local government where the state government office is located; allow a refund claim for occupational license fees paid for work physically performed outside of the local government's jurisdiction; establish requirements for refunds; apply the apportionment and refund requirements to incentive agreements entered into on or after January 1, 2001; amend KRS 67.780 to conform; provide that the Act may be cited as the Economic Development Incentive Retention Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-sb237"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in Senate",
+      "date": "2026-02-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (S)",
+      "date": "2026-02-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "G. Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"G. Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb237/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb237.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "2265"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:36Z",
+    "text_extraction_latest_update": "2026-07-21T21:02:54.349781Z"
+  }
+}

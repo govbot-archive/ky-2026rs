@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "SB120",
+  "title": "AN ACT relating to the Kentucky Board of Education and declaring an emergency.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Boards And Commissions",
+    "Children And Minors",
+    "County Clerks",
+    "Education, Elementary And Secondary",
+    "Effective Dates, Emergency",
+    "Elections And Voting",
+    "Local Mandate",
+    "Secretary Of State"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Amend KRS 156.029 to make members on the Kentucky Board of Education who represent each of the Supreme Court districts be elected in partisan elections instead of appointed; provide that the term of office will be 4 years from the first Monday in January following the election; provide that the initial term of a member elected to represent an even-numbered Supreme Court District will be 2 years and the initial term of a member elected to represent an odd-numbered Supreme Court District will be 4 years; remove language regarding the requirement to balance the demographic composition of the board; require the members elected to represent a Supreme Court district to reside in the district for at least 12 months prior to the election and for the duration of their terms; provide that general election laws apply and that removal is in accordance with KRS 415.050 and KRS 415.060;  permit the board to appoint the student member of the board in April of the student's sophomore year, rotate nonvoting member appointments by Supreme Court district instead of congressional district; povide that a vacancy shall be filled in accordance with Section 152 of the Constitution of Kentucky; amend KRS 156.040, 118.105, 118.165, 118.305, 118.315, 118.325, 118.356, 118.365, and 160.220 to conform; repeal KRS 156.031, 156.147, and 156.1475; provide that the terms of members appointed between the effective date of this Act and January 3, 2028, expire on that date; EMERGENCY."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-sb120"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in Senate",
+      "date": "2026-01-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:35Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (S)",
+      "date": "2026-01-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:35Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "G. Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"G. Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "L. Tichenor",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"L. Tichenor\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb120/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/note/26RS/sb120/LM.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb120.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "1417"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:35Z",
+    "text_extraction_latest_update": "2026-07-21T20:47:38.339097Z"
+  }
+}

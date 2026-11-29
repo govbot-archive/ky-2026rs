@@ -1,0 +1,107 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "SB330",
+  "title": "AN ACT relating to data centers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Contracts",
+    "Information Technology",
+    "Public Officers And Employees",
+    "Public Records And Reports",
+    "Public Utilities"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Create a new section of KRS Chapter 61 to define \"data center,\" \"nondisclosure or confidentiality agreement,\" and \"public agency\"; prohibit public agencies from entering into a nondisclosure or confidentiality agreement relating to a data center that expands confidentiality beyond what is authorized by the Kentucky Revised Statutes; provide that contractual provisions relating to data centers that waive, supersede, or expand the requirements of the Kentucky Open Records Act or Kentucky Open Meetings Act are void; provide that certain information be made publicly available when certain data center-related actions are taken or documents are executed; provide that aggregated data concerning projected or actual impacts on public utilities and certain other public areas shall not be deemed confidential solely because the information relates to a data center project; prohibit a nondisclosure or confidentiality agreement from restricting the authority of a local public official to discuss data center impacts or public participation, hearings, or proceedings otherwise require by law."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-sb330"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in Senate",
+      "date": "2026-03-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (S)",
+      "date": "2026-03-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "K. Herron",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"K. Herron\"}",
+      "organization_id": null
+    },
+    {
+      "name": "G. Neal",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"G. Neal\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb330/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb330.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "2278"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:36Z",
+    "text_extraction_latest_update": "2026-07-21T19:14:36.621092Z"
+  }
+}

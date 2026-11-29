@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "SB257",
+  "title": "AN ACT relating to Supplemental Nutrition Assistance Program eligibility.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Federal Laws And Regulations",
+    "Fiscal Note",
+    "Immigration",
+    "Public Assistance",
+    "State Agencies"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Amend KRS 205.178 to permit the Cabinet for Health and Family Services to receive and review monthly wage and salary information, fleeing felon information, and address change information for beneficiaries of the Supplemental Nutrition Assistance Program (SNAP); amend KRS 205.200 to prohibit the Cabinet for Health and Family Services from granting categorical eligibility for the Supplemental Nutrition Assistance Program for any noncash or in-kind services or other benefits, apply gross income standards higher than federal standards, and exempt households from gross income standards based on categorical eligibility; permit alternate vehicle allowance standards when determining SNAP benefits and eligibility; require the cabinet to recertify SNAP beneficiaries on a specific monthly schedule based on the beneficiaries' status; require SNAP beneficiaries be either a United States citizen, United States national, or an alien under certain qualifying statuses; require SNAP beneficiaries prove their qualifying status to the cabinet; require the cabinet to consider the income and financial resources of noneligible household members when determining eligibility and benefit allotment of SNAP benefits."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-sb257"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in Senate",
+      "date": "2026-02-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (S)",
+      "date": "2026-02-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    },
+    {
+      "description": "to Families & Children (S)",
+      "date": "2026-03-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "S. Funke Frommeyer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"S. Funke Frommeyer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb257/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb257.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "2143"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:36Z",
+    "text_extraction_latest_update": "2026-07-21T20:51:51.451508Z"
+  }
+}

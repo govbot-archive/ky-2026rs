@@ -1,0 +1,621 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "SB50",
+  "title": "AN ACT relating to the disposition of property.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Banks And Financial Institutions",
+    "Bonds Of Surety",
+    "Children And Minors",
+    "Circuit Clerks",
+    "County Clerks",
+    "Courts, District",
+    "Fiduciaries",
+    "Local Mandate",
+    "Motor Vehicles",
+    "Real Estate",
+    "Sheriffs",
+    "Short Titles And Popular Names",
+    "Taxation, Inheritance And Estate",
+    "Uniform Laws",
+    "Wills, Trusts, And Estates"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Amend KRS 391.010 to specify the share of the surviving spouse in real property in an intestate estate; amend KRS 392.020 to identify surplus personalty and surplus real estate and the share of the surviving spouse to surplus personalty and surplus real estate in an intestate estate; amend KRS 394.300 to set the period of time a county clerk is required to hold a recorded will and to whom the will shall be returned upon expiration of the time period; amend various sections of KRS Chapter 395 to establish requirements for appointment as a fiduciary, confidentiality protections of assets of an estate, and when a hearing for appointment may be waived; amend various sections of KRS Chapter 395 to establish a written declaration under penalty of perjury in lieu of a sworn oath when accepted by the court; amend KRS 395.130 to establish that no bond shall be required of a personal representative unless a surety bond is ordered by the court or required by statute; amend various sections of KRS Chapter 395 to set the requirements for filing an inventory, including penalties for failure to timely comply with the statutory requirements; amend KRS 395.255 to require the clerk of the court to report to the judge on a monthly basis all filings that are not timely filed; amend KRS 395.380, 395.390, and 395.400 to change requirements for the appointment of a public administrator or guardian; remove the sheriff as a public administrator; amend various sections of KRS Chapter 395 to establish procedures to dispense with administration of testate and intestate estates; amend various sections of KRS Chapter 395 to establish procedures for the filing of periodic and final settlements; amend KRS 395.990 to increase the penalty from $10 to $100 for a fiduciary failing to file an inventory or account; amend KRS 199.520 to deem a child of adoption to be a child of the petitioners for purposes of inheritance and succession if the child was adopted and resided with the petitioners prior to the age of 18; amend KRS 140.070 and 140.080 to identify Class A and Class B beneficiaries for purposes of inheritance tax and provide exemptions; amend KRS 64.012 to establish a flat fee of $33 for the recording of a will or other probate document or a court-ordered name change with the county clerk; amend KRS 142.010 to establish a tax of $4 for each recorded will to be collected by the clerk of the court and paid to the county clerk; amend KRS 401.040 to authorize the clerk of the court to collect the fee on behalf of the county clerk for filing a name change order; create a new section of KRS Chapter 186A to set a procedure for the transfer of a motor vehicle upon death; amend KRS 138.470 to include the transfer on death of a motor vehicle as an exemption from the tax imposed by KRS 138.460; create new sections of KRS Chapter 394 to enact the Uniform Electronic Wills Act; define terms; establish the applicability of electronic wills; address the effect of a will electronically executed in another jurisdiction; establish requirements for executing and revoking an electronic will; address records that are not executed in compliance with the requirements for an electronic will; provide requirements for an electronic will to be self-proving; allow for certified paper copies of an electronic will; create new sections of KRS Chapter 394 to enact the Uniform Electronic Estate Planning Documents Act; define terms; establish that a nontestamentary estate planning document or a signature on a nontestamentary estate planning document may not be denied legal effect or enforceability solely because it is in electronic form; provide that an electronic record of a document satisfies a requirement for a nontestamentary estate planning document to be in writing; establish notarization, acknowledgment, and verification requirements; create new sections of KRS Chapter 386 to enact the Kentucky Qualified Dispositions in Trust Act; define terms; establish requirements for qualified affidavit; prohibit claims by creditors against property subject to a qualified disposition to a qualified trust except under limited circumstances; provide that limitations on actions by creditors do not apply to past due child support, past due maintenance to a spouse or former spouse, or a written agreement, judgment, or order of a court for division of marital property of a spouse or former spouse; limit powers and rights of transferor to those conferred by the qualified trust; establish rules for avoiding a qualified disposition to a qualified trust; address rights of trustee and beneficiary when a qualified disposition has been avoided; provide that a spendthrift provision acts as a restriction on the transferor's beneficial interest in the trust under law other than bankruptcy law; enumerate persons who may not act as a qualified trustee; allow a transferor to appoint trust advisors; provide for the appointment of a successor trustee in certain circumstances; provide that the inclusion of certain provisions in the qualified trust instrument does not deem the trust to be revocable; specify application to trusts and dispositions of property on or after effective date of Act; establish a new subchapter of KRS Chapter 386B and create new sections to enact the Uniform Directed Trust Act; define terms; establish that the Act does not apply to powers of appointment; subject trust directors to same rules, liabilities, and fiduciary duties as trustees; enumerate powers of trust director and responsibilities of trustee in a trust under direction; provide for liability of trust director for breach of trust; time limitation for breach of trust action; require communication of information between trustees and trust directors; establish a new subchapter of KRS Chapter 386B and create new sections to enact the Uniform Trust Decanting Act; define terms; applicability of provisions; require fiduciaries to act in accordance with fiduciary duties in exercising trust decanting power; specify notice requirements prior to exercise of the decanting power; address authority to represent and bind or another person under a first-trust instrument; allow court intervention in disputes regarding the exercise of the decanting power; require an exercise of the decanting power to be made in a record signed by an authorized fiduciary; allow an authorized fiduciary with expanded distributive discretion over the principal of a first trust to exercise decanting power over the principal of the first trust; specify trust provisions and actions permissible when property is decanted to a second trust by such a fiduciary; allow an authorized fiduciary with limited distributive discretion over the principal of a first trust to exercising decanting power over the principal of the first trust; specify trust provisions and actions permissible when property is decanted to a second trust by such a fiduciary; establish rules for decanting to a special needs trust; establish rules to protect charitable trust interests; provide for limitations on decanting power through restrictions in a first-trust instrument; prohibit decanting to a second trust to increase fiduciary compensation unless beneficiaries of the second trust agree to the increase or it is approved by a court; address fiduciary compensation and liability in a second-trust instrument; provide for limitations on authority of authorized fiduciary to exercise decanting power to modify provisions relating to removal or replacement of the fiduciary; set limitations for exercise of the decanting power with respect to transfers of property affecting tax liability; specify requirements for duration of a second trust; allow authorized fiduciary to exercise decanting power regardless of whether the fiduciary could have made or would have been compelled to make a discretionary distribution under discretionary distribution standard of the first trust; provide for circumstances where decanting power is effective even if second trust does not comply in part with the provisions of the Act; provide for decanting powers to an animal trust; establish rules for disposition of later-discovered property; provide that obligations enforceable against first trust are enforceable to same extent against second trust; require provisions to be applied and construed so as to promote uniformity among states; conform to federal requirements related to electronic signatures and records; amend various sections of the Kentucky Revised Statutes to conform; repeal KRS 395.635, relating to certification of list of delinquent fiduciaries; repeal KRS 386B.8-080, relating to a settlor's power to direct a trust; repeal KRS 386.175, relating to second trusts; establish short titles."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-sb50"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in Senate",
+      "date": "2026-02-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (S)",
+      "date": "2026-02-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Judiciary (S)",
+      "date": "2026-02-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "reported favorably, 1st reading, to Calendar",
+      "date": "2026-02-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "2nd reading, to Rules",
+      "date": "2026-02-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "recommitted to Appropriations & Revenue (S)",
+      "date": "2026-02-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "taken from Appropriations & Revenue (S)",
+      "date": "2026-02-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "returned to Rules",
+      "date": "2026-02-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (1) filed",
+      "date": "2026-03-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (2) filed",
+      "date": "2026-03-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "posted for passage in the Regular Orders of the Day for Wednesday, March 04 2026",
+      "date": "2026-03-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "3rd reading",
+      "date": "2026-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (1) withdrawn",
+      "date": "2026-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "passed 36-0 with Floor Amendment (2)",
+      "date": "2026-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "received in House",
+      "date": "2026-03-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (H)",
+      "date": "2026-03-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Judiciary (H)",
+      "date": "2026-03-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "reported favorably, 1st reading, to Calendar with Committee Substitute (1)",
+      "date": "2026-03-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (1) filed to Committee Substitute",
+      "date": "2026-03-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "2nd reading, to Rules",
+      "date": "2026-03-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (2) filed to Committee Substitute",
+      "date": "2026-03-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (3) filed to Committee Substitute",
+      "date": "2026-03-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (4) filed to Committee Substitute",
+      "date": "2026-03-31T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "posted for passage in the Regular Orders of the Day for Wednesday, April 01 2026",
+      "date": "2026-03-31T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "Committee Substitute (1) adopted",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "floor amendment (2) defeated",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "3rd reading, passed 78-12 with Committee Substitute (1) and  Floor Amendments (4) and (3)",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "received in Senate",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Rules (S)",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "taken from Rules",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "posted for passage for concurrence in House Committee Substitute (1) and  Floor Amendments (3) and (4)",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "Senate concurred in Committee Substitute (1) and  Floor Amendments (4) and (3)",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "passed 36-0",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "enrolled, signed by President of the Senate",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "enrolled, signed by Speaker of the House",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "delivered to Governor",
+      "date": "2026-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "signed by Governor (Acts Ch. 134)",
+      "date": "2026-04-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "B. Storm",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"B. Storm\"}",
+      "organization_id": null
+    },
+    {
+      "name": "R. Stivers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"R. Stivers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Acts Chapter 134",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0134.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Current/Final",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb50/bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb50/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Proposed Senate Floor Amendment 1",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/SFA1.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed Senate Floor Amendment 2",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/SFA2.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed House Committee Substitute 1",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/HCS1.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed House Floor Amendment 1",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/HFA1.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed House Floor Amendment 2",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/HFA2.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed House Floor Amendment 3",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/HFA3.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed House Floor Amendment 4",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/SB50/HFA4.pdf",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/note/26RS/sb50/LM.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb50.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "141"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:37Z",
+    "text_extraction_latest_update": "2026-07-21T19:51:52.389513Z"
+  }
+}

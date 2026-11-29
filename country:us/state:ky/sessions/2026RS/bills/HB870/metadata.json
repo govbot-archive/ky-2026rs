@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "HB870",
+  "title": "AN ACT relating to public transportation, making an appropriation therefor, and declaring an emergency.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Effective Dates, Emergency",
+    "Funds",
+    "Motor Vehicles",
+    "Reports Mandated",
+    "State Agencies",
+    "Taxation",
+    "Taxation, Income--Corporate",
+    "Taxation, Income--Individual",
+    "Transportation",
+    "Workforce"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Amend KRS 96A.096 to include voluntary contributions by a Kentucky employer up to 0.05% of the Kentucky employer's total payroll in the Kentucky public transportation development fund; require the fund to be administered by the Transportation Cabinet; require the moneys received from the voluntary contributions to be used for providing public transit for workforce mobility needs; specify how the moneys in the fund for public transit are distributed; require annual reporting to the Transportation Cabinet from each public transit system that receives money from the fund; require annual reporting from the Transportation Cabinet to the Legislative Research Commission; create a new section of KRS Chapter 141 to define \"public transportation contribution,\" \"Kentucky public transportation development fund,\" and \"transit authority\"; establish the public transportation contribution credit for taxes imposed in KRS 141.020 or 141.040 and 141.0401 for public transportation contributions provided by a Kentucky employer; limit the credit to 50% of the total amount of the public transportation contribution made for the taxable year by the employer; require annual reporting by the Department of Revenue on the credits claimed; amend KRS 141.0205 to order the credits; amend KRS 131.190 to allow the Department of Revenue to report on the credit; appropriate $30 million in general fund moneys in each fiscal year of the 2026-2028 biennium to the Kentucky public transportation development fund; APPROPRIATION; EMERGENCY."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-hb870"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in House",
+      "date": "2026-03-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (H)",
+      "date": "2026-03-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    },
+    {
+      "description": "to Appropriations & Revenue (H)",
+      "date": "2026-03-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:36Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J. Watkins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"J. Watkins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb870/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb870.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "858"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:36Z",
+    "text_extraction_latest_update": "2026-07-21T19:11:04.870933Z"
+  }
+}

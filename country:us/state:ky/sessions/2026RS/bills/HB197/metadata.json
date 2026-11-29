@@ -1,0 +1,112 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "HB197",
+  "title": "AN ACT relating to soil conservation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Administrative Regulations And Proceedings",
+    "Agriculture",
+    "Environment And Conservation",
+    "Forests And Forestry",
+    "Pollution",
+    "Water Supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Create new sections of KRS Chapter 262 to establish the Healthy Soils Program and the Healthy Soils Program fund in the Department for Natural Resources, Division of Conservation; require the department to provide technical advice and assistance and to assist with soil health assessments and soil health plans; require the commissioner to approve applications for grants and other types of financial assistance under the Healthy Soils Program; authorize the department to promulgate administrative regulations to implement the Healthy Soils Program and the Healthy Soils Program fund; amend KRS 146.100 to require the director of the Division of Conservation to have experience in healthy soil practices; amend KRS 224.71-110 to require the Agriculture Water Quality Authority to promote soil restoration and include an organic agriculture organization among appointments to the authority and add healthy soil practices as a committee; amend KRS 262.010 to define \"healthy soil practices,\" \"soil health,\" \"soil health assessment,\" and \"watershed health\"; amend KRS 262.020 to add restoration, biological diversity, watershed health, and healthy soil practices to the purpose of soil and water conservation districts; amend KRS 262.748 and 262.778 to conform."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-hb197"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in House",
+      "date": "2026-01-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (H)",
+      "date": "2026-01-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    },
+    {
+      "description": "to Natural Resources & Energy (H)",
+      "date": "2026-01-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:37Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "N. Kulkarni",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"N. Kulkarni\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb197/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb197.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "823"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:37Z",
+    "text_extraction_latest_update": "2026-07-21T21:09:35.906921Z"
+  }
+}

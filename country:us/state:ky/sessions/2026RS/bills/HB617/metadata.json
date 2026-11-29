@@ -1,0 +1,184 @@
+{
+  "legislative_session": "2026RS",
+  "identifier": "HB617",
+  "title": "AN ACT relating to planning and zoning.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Cities",
+    "Civil Actions",
+    "Consolidated Local Governments",
+    "Counties",
+    "Counties, Urban",
+    "Effective Dates, Delayed",
+    "Housing, Building, And Construction",
+    "Land Use",
+    "Local Mandate",
+    "Planning And Zoning"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Create a new section of KRS Chapter 100 to define \"qualifying planning unit,\" \"qualifying residential development,\" \"small lot,\" \"service document,\" and \"transitional buffer\"; prohibit a qualifying planning unit from establishing certain restrictions on a qualifying residential development or small lot; allow a qualifying planning unit to adopt generally applicable regulations related to specified environmental features, and other matters for which a planning unit is authorized to regulate; establish that there is no effect on property owner's associations; establish a cause of action and recovery costs and awarding of attorney's fees if successful; establish limitations on when a qualifying planning unit may deny a development; allow a developer to modify and resubmit development plans after a denial; require a qualifying planning unit alleging substantial negative impacts to articulate those impacts and demonstrate them under clear and convincing evidentiary standard; establish a cause of action by a developer to bring suit for a development plan denial; permit a local government to require a transitional buffer between existing development and a qualifying residential development; create a new section of KRS Chapter 100 to prohibit a planning unit from adopting certain space requirements for parking; direct that the prohibition does not alleviate responsibility to provide accessible parking; allow a planning unit to deny a development if there would be substantial negative impacts; allow a developer to modify and resubmit plans to remediate negative impacts; require a planning unit alleging substantial negative impacts to articulate those impacts and demonstrate them under clear and convincing evidentiary standard; establish a cause of action by a developer for a denial due to a substantial negative impact; create a new section of KRS Chapter 100 to define \"mixed-use residential development,\" \"multifamily residential development,\" and \"qualifying planning unit\"; direct that in a qualifying planning unit mixed-use and multifamily developments are permitted use in commercial zones; prohibit a qualifying planning unit from imposing requirements on those developments more restrictive than other uses in the zone or to have certain parking requirements; EFFECTIVE July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ky-2026rs-hb617"
+    }
+  ],
+  "actions": [
+    {
+      "description": "introduced in House",
+      "date": "2026-02-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:38Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (H)",
+      "date": "2026-02-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:38Z"
+      }
+    },
+    {
+      "description": "to Local Government (H)",
+      "date": "2026-02-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:38Z"
+      }
+    },
+    {
+      "description": "taken from Local Government (H)",
+      "date": "2026-03-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:38Z"
+      }
+    },
+    {
+      "description": "1st reading",
+      "date": "2026-03-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:38Z"
+      }
+    },
+    {
+      "description": "returned to Local Government (H)",
+      "date": "2026-03-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:38Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "S. Witten",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"S. Witten\"}",
+      "organization_id": null
+    },
+    {
+      "name": "T. Huff",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"T. Huff\"}",
+      "organization_id": null
+    },
+    {
+      "name": "T. Roberts",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"T. Roberts\"}",
+      "organization_id": null
+    },
+    {
+      "name": "R. White",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"R. White\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb617/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/note/26RS/hb617/LM.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb617.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "980"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:38Z",
+    "text_extraction_latest_update": "2026-07-21T19:36:50.536398Z"
+  }
+}
